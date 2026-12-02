@@ -29,7 +29,9 @@ INSERT IGNORE INTO universities (id, name, location) VALUES
 (6, 'Shoolini University', 'Solan, Himachal Pradesh'),
 (15, 'GLA University', 'Mathura, Uttar Pradesh'),
 (16, 'Manipal University Jaipur', 'Jaipur, Rajasthan'),
-(17, 'Sikkim Manipal University', 'Gangtok, Sikkim');
+(17, 'Sikkim Manipal University', 'Gangtok, Sikkim'),
+(18, 'Alliance University', 'Bengaluru, Karnataka'),
+(19, 'SGT University', 'Gurugram, Haryana');
 
 -- Courses
 INSERT IGNORE INTO courses (id, university_id, name, duration, fees) VALUES
@@ -74,7 +76,15 @@ INSERT IGNORE INTO courses (id, university_id, name, duration, fees) VALUES
 (119, 17, 'MA in Sociology', '2 Years', NULL),
 (120, 17, 'MA in Political Science', '2 Years', NULL),
 (121, 17, 'B.Com', '3 Years', NULL),
-(122, 17, 'M.Com', '2 Years', NULL);
+(122, 17, 'M.Com', '2 Years', NULL),
+(123, 18, 'BBA', '3 Years', NULL),
+(124, 18, 'BCom', '3 Years', NULL),
+(125, 18, 'MBA', '2 Years', NULL),
+(126, 19, 'BCom', '3 Years', NULL),
+(127, 19, 'BBA', '3 Years', NULL),
+(128, 19, 'BCA', '3 Years', NULL),
+(129, 19, 'MBA', '2 Years', NULL),
+(130, 19, 'MCA', '2 Years', NULL);
 
 -- Sample Leads (ON DUPLICATE KEY UPDATE keeps sample data clean on repeated runs)
 INSERT INTO leads (id, student_name, email, phone, university_id, course_id, center_id, subcenter_id, lead_type, status, adm_status) VALUES
